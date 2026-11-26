@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Organizamos cumpleaños, bodas, quinceañeros, baby showers y eventos corporativos en Lima. Cotiza tu evento en línea.">
+  <meta name="theme-color" content="#5B2A86">
+  <title>Fiesta Viva | Organización de eventos en Lima</title>
+  <link rel="icon" href="img/favicon.png" type="image/png">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header class="encabezado">
+    <div class="contenedor encabezado__fila">
+      <a href="#inicio" class="logo" aria-label="Fiesta Viva, ir al inicio">
+        <img src="img/logo-fiesta-viva.png" alt="Fiesta Viva, organización de eventos" width="240" height="70">
+      </a>
+      <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu-principal">
+        <span class="menu-boton__barra" aria-hidden="true"></span>
+        <span class="visualmente-oculto">Abrir menú</span>
+      </button>
+      <nav aria-label="Navegación principal">
+        <ul id="menu-principal" class="menu">
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#paquetes">Paquetes</a></li>
+          <li><a href="#galeria">Galería</a></li>
+          <li><a href="#cotizador" class="boton boton--pequeno">Cotizar</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section id="inicio" class="hero">
+      <picture>
+        <source type="image/webp" srcset="img/hero-fiesta-800.webp 800w, img/hero-fiesta.webp 1600w" sizes="100vw">
+        <img class="hero__imagen" src="img/hero-fiesta.jpg"
+          srcset="img/hero-fiesta-800.jpg 800w, img/hero-fiesta.jpg 1600w"
+          sizes="100vw" width="1600" height="900" alt="" fetchpriority="high">
+      </picture>
+      <div class="hero__velo"></div>
+      <div class="contenedor hero__contenido">
+        <p class="hero__etiqueta">Organización integral de eventos</p>
+        <h1>Tu celebración, sin estrés y con mucha vida</h1>
+        <p class="hero__texto">Planificamos, decoramos y coordinamos cada detalle de tu evento en Lima, desde 20 hasta 500 invitados.</p>
+        <div class="hero__acciones">
+          <a href="#cotizador" class="boton">Cotiza tu evento</a>
+          <a href="#servicios" class="boton boton--claro">Ver servicios</a>
+        </div>
+      </div>
+      <span class="hero__confeti" aria-hidden="true">✦　✧　✦</span>
+    </section>
+
+    <section id="servicios" class="seccion">
+      <div class="contenedor">
+        <p class="sobrelinea">Momentos que se recuerdan</p>
+        <h2>Nuestros servicios</h2>
+        <p class="seccion__intro">Un equipo dedicado para cada tipo de celebración.</p>
+        <div class="tarjetas">
+          <article class="tarjeta">
+            <picture><source type="image/webp" srcset="img/servicio-cumpleanos.webp"><img src="img/servicio-cumpleanos.jpg" width="800" height="600" loading="lazy" alt="Torta de cumpleaños con decoración festiva"></picture>
+            <div class="tarjeta__cuerpo"><h3>Cumpleaños</h3><p>Temáticas personalizadas, torta, decoración con globos y animación para todas las edades.</p></div>
+          </article>
+          <article class="tarjeta">
+            <picture><source type="image/webp" srcset="img/servicio-bodas.webp"><img src="img/servicio-bodas.jpg" width="800" height="600" loading="lazy" alt="Decoración elegante para una boda"></picture>
+            <div class="tarjeta__cuerpo"><h3>Bodas</h3><p>Ceremonia y recepción con ambientación floral, banquete, música y coordinación del gran día.</p></div>
+          </article>
+          <article class="tarjeta">
+            <picture><source type="image/webp" srcset="img/servicio-quinceanero.webp"><img src="img/servicio-quinceanero.jpg" width="800" height="600" loading="lazy" alt="Ambientación para una fiesta de quince años"></picture>
+            <div class="tarjeta__cuerpo"><h3>Quinceañeros</h3><p>Una celebración especial con decoración, música y espacios preparados para brillar.</p></div>
+          </article>
+          <article class="tarjeta">
+            <picture><source type="image/webp" srcset="img/servicio-baby-shower.webp"><img src="img/servicio-baby-shower.jpg" width="800" height="600" loading="lazy" alt="Decoración delicada para baby shower"></picture>
+            <div class="tarjeta__cuerpo"><h3>Baby showers</h3><p>Detalles tiernos, mesa temática y actividades para compartir la dulce espera.</p></div>
+          </article>
+          <article class="tarjeta">
+            <picture><source type="image/webp" srcset="img/servicio-corporativo.webp"><img src="img/servicio-corporativo.jpg" width="800" height="600" loading="lazy" alt="Salón preparado para un evento corporativo"></picture>
+            <div class="tarjeta__cuerpo"><h3>Eventos corporativos</h3><p>Organización de reuniones, lanzamientos y celebraciones para equipos y empresas.</p></div>
+          </article>
+          <article class="tarjeta">
+            <picture><source type="image/webp" srcset="img/servicio-infantil.webp"><img src="img/servicio-infantil.jpg" width="800" height="600" loading="lazy" alt="Fiesta infantil colorida con globos"></picture>
+            <div class="tarjeta__cuerpo"><h3>Fiestas infantiles</h3><p>Juegos, colores y animación para que los más pequeños vivan un día inolvidable.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="paquetes" class="seccion seccion--suave">
+      <div class="contenedor">
+        <p class="sobrelinea">Elige cómo celebrar</p>
+        <h2>Paquetes por invitado</h2>
+        <p class="seccion__intro">Precios referenciales por persona, sin IGV.</p>
+        <div class="paquetes">
+          <article class="paquete">
+            <div class="paquete__icono" aria-hidden="true">✧</div>
+            <h3>Esencial</h3>
+            <p class="paquete__precio">S/ 45 <span>por invitado</span></p>
+            <ul><li>Local y mobiliario básico</li><li>Decoración temática</li><li>Bocaditos y bebidas</li></ul>
+            <a href="#cotizador" class="boton boton--contorno">Elegir paquete</a>
+          </article>
+          <article class="paquete paquete--destacado">
+            <p class="paquete__cinta">Más elegido</p>
+            <div class="paquete__icono" aria-hidden="true">✦</div>
+            <h3>Clásico</h3>
+            <p class="paquete__precio">S/ 70 <span>por invitado</span></p>
+            <ul><li>Todo lo del paquete Esencial</li><li>Cena o almuerzo de dos tiempos</li><li>Torta y coordinadora de evento</li></ul>
+            <a href="#cotizador" class="boton">Elegir paquete</a>
+          </article>
+          <article class="paquete">
+            <div class="paquete__icono" aria-hidden="true">✺</div>
+            <h3>Premium</h3>
+            <p class="paquete__precio">S/ 110 <span>por invitado</span></p>
+            <ul><li>Todo lo del paquete Clásico</li><li>Banquete de tres tiempos y barra libre</li><li>Decoración floral e iluminación</li></ul>
+            <a href="#cotizador" class="boton boton--contorno">Elegir paquete</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="galeria" class="seccion">
+      <div class="contenedor">
+        <p class="sobrelinea">Inspiración para tu día</p>
+        <h2>Galería de ambientaciones</h2>
+        <p class="seccion__intro">Ideas para darle personalidad a cada celebración.</p>
+        <div class="galeria">
+          <figure><picture><source type="image/webp" srcset="img/galeria-mesa-postres.webp"><img src="img/galeria-mesa-postres.jpg" width="800" height="600" loading="lazy" alt="Mesa de postres con torta y dulces"></picture><figcaption>Mesa de postres</figcaption></figure>
+          <figure><picture><source type="image/webp" srcset="img/galeria-arco-globos.webp"><img src="img/galeria-arco-globos.jpg" width="800" height="600" loading="lazy" alt="Arco decorativo de globos de colores"></picture><figcaption>Arco de globos</figcaption></figure>
+          <figure><picture><source type="image/webp" srcset="img/galeria-pista-baile.webp"><img src="img/galeria-pista-baile.jpg" width="800" height="600" loading="lazy" alt="Pista de baile iluminada para una fiesta"></picture><figcaption>Pista de baile</figcaption></figure>
+          <figure><picture><source type="image/webp" srcset="img/galeria-brindis.webp"><img src="img/galeria-brindis.jpg" width="800" height="600" loading="lazy" alt="Copas preparadas para un brindis"></picture><figcaption>El brindis</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="cotizador" class="seccion seccion--suave">
+      <div class="contenedor cotizador">
+        <div>
+          <p class="sobrelinea">Planeemos juntos</p>
+          <h2>Cotiza tu evento</h2>
+          <p class="seccion__intro">Completa el formulario y obtén un precio referencial al instante.</p>
+          <form id="form-cotizacion" class="formulario" novalidate>
+            <div class="campo">
+              <label for="nombre">Nombre completo</label>
+              <input type="text" id="nombre" name="nombre" autocomplete="name" minlength="3" aria-describedby="error-nombre">
+              <p class="campo__error" id="error-nombre" aria-live="polite"></p>
+            </div>
+            <div class="campo">
+              <label for="correo">Correo electrónico</label>
+              <input type="email" id="correo" name="correo" autocomplete="email" aria-describedby="error-correo">
+              <p class="campo__error" id="error-correo" aria-live="polite"></p>
+            </div>
+            <div class="campo">
+              <label for="tipo">Tipo de evento</label>
+              <select id="tipo" name="tipo" aria-describedby="error-tipo">
+                <option value="">Selecciona una opción</option>
+                <option value="cumpleanos">Cumpleaños</option><option value="boda">Boda</option>
+                <option value="quinceanero">Quinceañero</option><option value="babyshower">Baby shower</option>
+                <option value="corporativo">Evento corporativo</option><option value="infantil">Fiesta infantil</option>
+              </select>
+              <p class="campo__error" id="error-tipo" aria-live="polite"></p>
+            </div>
+            <div class="campo-doble">
+              <div class="campo">
+                <label for="fecha">Fecha del evento</label>
+                <input type="date" id="fecha" name="fecha" aria-describedby="error-fecha">
+                <p class="campo__error" id="error-fecha" aria-live="polite"></p>
+              </div>
+              <div class="campo">
+                <label for="invitados">N.° de invitados</label>
+                <input type="number" id="invitados" name="invitados" min="20" max="500" step="1" inputmode="numeric" aria-describedby="error-invitados">
+                <p class="campo__error" id="error-invitados" aria-live="polite"></p>
+              </div>
+            </div>
+            <fieldset class="campo">
+              <legend>Paquete</legend>
+              <label class="opcion"><input type="radio" name="paquete" value="esencial"> Esencial (S/ 45)</label>
+              <label class="opcion"><input type="radio" name="paquete" value="clasico" checked> Clásico (S/ 70)</label>
+              <label class="opcion"><input type="radio" name="paquete" value="premium"> Premium (S/ 110)</label>
+              <p class="campo__error" id="error-paquete" aria-live="polite"></p>
+            </fieldset>
+            <fieldset class="campo">
+              <legend>Servicios adicionales</legend>
+              <label class="opcion"><input type="checkbox" name="extras" value="dj"> DJ y sonido (S/ 900)</label>
+              <label class="opcion"><input type="checkbox" name="extras" value="foto"> Fotografía y video (S/ 1 200)</label>
+              <label class="opcion"><input type="checkbox" name="extras" value="horaLoca"> Hora loca (S/ 650)</label>
+              <label class="opcion"><input type="checkbox" name="extras" value="animacion"> Animación infantil (S/ 500)</label>
+              <label class="opcion"><input type="checkbox" name="extras" value="postres"> Mesa de postres (S/ 750)</label>
+            </fieldset>
+            <button type="submit" class="boton boton--ancho">Calcular cotización <span aria-hidden="true">→</span></button>
+          </form>
+        </div>
+        <aside class="resumen" aria-live="polite" aria-atomic="true">
+          <div class="resumen__marca" aria-hidden="true">✦</div>
+          <h3>Resumen de tu cotización</h3>
+          <div id="resultado"><p class="resumen__vacio">Completa el formulario para ver el detalle y el precio estimado.</p></div>
+          <p class="resumen__nota">El importe mostrado es referencial y está sujeto a confirmación por nuestro equipo.</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie__fila">
+      <div>
+        <img src="img/logo-fiesta-viva.png" alt="Fiesta Viva" width="180" height="53" loading="lazy">
+        <p>Av. Primavera 1450, Santiago de Surco, Lima<br>contacto@fiestaviva.example · (01) 000-0000</p>
+      </div>
+      <div class="pie__ia">
+        <h2>Transparencia en el uso de IA</h2>
+        <p>Los textos de este sitio se redactaron con apoyo de asistentes de IA y fueron revisados por el equipo. Las imágenes son ilustraciones de referencia, no fotografías de eventos reales.</p>
+      </div>
+    </div>
+    <p class="pie__legal">© <span id="anio">2026</span> Fiesta Viva Eventos S.A.C. · Empresa ficticia creada con fines académicos.</p>
+  </footer>
+
+  <script src="js/cotizador.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
